@@ -19,11 +19,11 @@ enabled: true
 # NB: dropName works slightly differently for players.
 players:
   enabled: true
-  # Set useGenericDropName to `true` to use a generic drop name for player meat.
+  # Set useDropNameInsteadOfUsernameto `true` to use a generic drop name for player meat.
   # This will allow player meat to stack easier, but all drops will be labeled "(Raw/Cooked) <dropName>"
-  # If useGenericDropName is `false`, player drops will be named "<Username>'s Flesh"
-  useGenericDropName: false
-  # Only used if useGenericDropName is true.
+  # If useDropNameInsteadOfUsernameis `false`, player drops will be named "<Username>'s Flesh"
+  useDropNameInsteadOfUsername: false
+  # Only used if useDropNameInsteadOfUsernameis true.
   dropName: Human Flesh
   entity: PLAYER
   foodBase: BEEF
