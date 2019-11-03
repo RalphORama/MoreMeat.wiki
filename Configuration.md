@@ -66,4 +66,4 @@ meats:
 version: 1
 ```
 
-Note: This page exists because of issue #2.  If you want to help out, go see if you can suggest an answer.  Thanks!
+Note: This page exists because of issue [#2](https://github.com/RalphORama/MoreMeat/issues/2).  If you want to help out, go see if you can suggest an answer.  Thanks!
