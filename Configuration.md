@@ -65,3 +65,5 @@ meats:
 # Please don't touch this!
 version: 1
 ```
+
+Note: This page exists because of issue #2.  If you want to help out, go see if you can suggest an answer.  Thanks!
