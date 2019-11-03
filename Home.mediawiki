@@ -1,0 +1,3 @@
+Welcome to the MoreMeat wiki!
+
+Currently the only page is [[Configuration]].
